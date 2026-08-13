@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Momenta — թվային հրավերներ հարսանիքի, ծննդյան օրվա և ընտանեկան տոների համար։ Գեղեցիկ, հարմար և պատրաստված ձեր տոնի համար։" />
+  <meta name="theme-color" content="#f6ebe3" />
+  <meta property="og:title" content="Momenta — թվային հրավերներ" />
+  <meta property="og:description" content="Առցանց հրավերներ հարսանիքի, ծննդյան օրվա և ընտանեկան տոների համար։" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/logo-mark.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="img/logo-mark.png" type="image/png" />
+  <link rel="apple-touch-icon" href="img/logo-mark.png" />
+  <title>Momenta — թվային հրավերներ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Noto+Sans+Armenian:wght@300;400;500;600&family=Noto+Serif+Armenian:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=20260813o" />
+  <link rel="stylesheet" href="mobile.css?v=20260813o" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Անցնել բովանդակությանը</a>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark">
+          <img src="img/logo-mark.png" alt="Momenta" width="72" height="72" decoding="async" />
+        </span>
+        <span class="brand__copy">
+          <span class="brand__name">Momenta</span>
+          <span class="brand__tag">թվային հրավերներ</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Գլխավոր նավիգացիա">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#about" data-section="about">Մեր մասին</a></li>
+          <li><a class="site-nav__link" href="#services" data-section="services">Ծառայություններ</a></li>
+          <li><a class="site-nav__link" href="#work" data-section="work">Աշխատանքներ</a></li>
+          <li><a class="site-nav__link" href="#process" data-section="process">Գործընթաց</a></li>
+          <li><a class="site-nav__link" href="#contact" data-section="contact">Կապ</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="#contact" class="site-header__cta">Պատվիրել</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navDrawer"
+          aria-label="Բացել մենյուն"
+        >
+          <span class="nav-toggle__lines" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-drawer" id="navDrawer" hidden>
+    <button type="button" class="nav-drawer__backdrop" data-close-nav aria-label="Փակել մենյուն"></button>
+    <div class="nav-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="navDrawerTitle">
+      <div class="nav-drawer__head">
+        <div class="nav-drawer__brand-wrap">
+          <span class="brand__mark brand__mark--sm">
+            <img src="img/logo-mark.png" alt="" width="56" height="56" decoding="async" />
+          </span>
+          <div>
+            <p class="nav-drawer__eyebrow" id="navDrawerTitle">Նավիգացիա</p>
+            <p class="nav-drawer__brand">Momenta</p>
+          </div>
+        </div>
+        <button type="button" class="nav-drawer__close" data-close-nav aria-label="Փակել մենյուն">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav aria-label="Գլխավոր մենյու">
+        <ul class="nav-drawer__list">
+          <li><a href="#about" data-nav-link><span class="nav-drawer__num">01</span><span class="nav-drawer__label">Մեր մասին</span></a></li>
+          <li><a href="#services" data-nav-link><span class="nav-drawer__num">02</span><span class="nav-drawer__label">Ծառայություններ</span></a></li>
+          <li><a href="#work" data-nav-link><span class="nav-drawer__num">03</span><span class="nav-drawer__label">Աշխատանքներ</span></a></li>
+          <li><a href="#process" data-nav-link><span class="nav-drawer__num">04</span><span class="nav-drawer__label">Գործընթաց</span></a></li>
+          <li><a href="#contact" data-nav-link><span class="nav-drawer__num">05</span><span class="nav-drawer__label">Կապ</span></a></li>
+        </ul>
+      </nav>
+      <div class="nav-drawer__foot">
+        <p class="nav-drawer__note">Պատրաստենք ձեր հրավերը միասին</p>
+        <a href="#contact" class="btn btn--primary nav-drawer__cta" data-nav-link>Պատվիրել հրավեր</a>
+        <a class="nav-drawer__mail" href="https://t.me/nazaryan21mann" target="_blank" rel="noopener noreferrer">t.me/Momenta</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="hero__eyebrow reveal">Թվային հրավերների ստուդիա</p>
+          <h1 class="hero__title reveal">Momenta</h1>
+          <p class="hero__script reveal">beautiful invitations, simply online</p>
+          <p class="hero__lede reveal">
+            Ստեղծում ենք առցանց հրավերներ հարսանիքի, ծննդյան օրվա և ընտանեկան տոների համար՝
+            գեղեցիկ տեսքով և հստակ տեղեկությամբ հյուրերի համար։
+          </p>
+          <div class="hero__ctas reveal">
+            <a href="#contact" class="btn btn--primary">Սկսել պատվերը</a>
+            <a href="#work" class="btn btn--soft">Դիտել օրինակները</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="hero__stack">
+            <div class="hero__card hero__card--back" style="--img:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80')"></div>
+            <div class="hero__card hero__card--main" style="--img:url('https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1000&q=80')"></div>
+          </div>
+          <div class="hero__float">
+            <span>Online invite</span>
+            <strong>Ձեր տոնը՝ մեկ հղումով</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <div class="strip__inner">
+          <span>Հարսանիք</span><i></i>
+          <span>Ծննդյան օր</span><i></i>
+          <span>Ընտանեկան տոն</span><i></i>
+          <span>RSVP</span><i></i>
+          <span>Քարտեզ</span><i></i>
+          <span>Հետհաշվարկ</span><i></i>
+          <span>Օրվա ծրագիր</span><i></i>
+          <span>Երաժշտություն</span><i></i>
+          <span>Թվային հրավեր</span><i></i>
+          <span>Հյուրերի հղում</span><i></i>
+          <span>Նշանադրություն</span><i></i>
+          <span>Հոբելյան</span><i></i>
+          <span>Մկրտություն</span><i></i>
+          <span>Momenta</span><i></i>
+        </div>
+        <div class="strip__inner" aria-hidden="true">
+          <span>Հարսանիք</span><i></i>
+          <span>Ծննդյան օր</span><i></i>
+          <span>Ընտանեկան տոն</span><i></i>
+          <span>RSVP</span><i></i>
+          <span>Քարտեզ</span><i></i>
+          <span>Հետհաշվարկ</span><i></i>
+          <span>Օրվա ծրագիր</span><i></i>
+          <span>Երաժշտություն</span><i></i>
+          <span>Թվային հրավեր</span><i></i>
+          <span>Հյուրերի հղում</span><i></i>
+          <span>Նշանադրություն</span><i></i>
+          <span>Հոբելյան</span><i></i>
+          <span>Մկրտություն</span><i></i>
+          <span>Momenta</span><i></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about__layout">
+        <div class="about__panel reveal">
+          <p class="about__quote">«Հրավերը պետք է գեղեցիկ լինի և հասկանալի՝ առաջին վայրկյանից։»</p>
+          <p class="about__sign">Momenta studio</p>
+        </div>
+        <div class="about__main">
+          <p class="section__eyebrow reveal">Մեր մասին</p>
+          <h2 class="section__title reveal">Գեղեցիկ հրավեր, որն աշխատում է</h2>
+          <p class="about__text reveal">
+            Momenta-ն պատրաստում է թվային հրավերներ՝ գլխավոր էջով, հետհաշվարկով, օրվա ծրագրով,
+            քարտեզով, մասնակցության հաստատմամբ և երաժշտությամբ։ Ամեն ինչ մեկ կայքում է։
+          </p>
+          <p class="about__text reveal">
+            Յուրաքանչյուր պատվեր առանձին է։ Դուք ստանում եք պատրաստի հղում՝ ուղարկելու ընտանիքին և ընկերներին։
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Ծառայություններ</p>
+          <h2 class="section__title">Ձեր տոնի համար՝ պատրաստի լուծում</h2>
+          <p class="section__lede">Ընտրեք ուղղությունը։ Մենք կառաջարկենք ոճը, կառուցվածքը և ժամկետը։</p>
+        </header>
+        <ul class="services__list">
+          <li class="service service--a reveal" style="--i:0">
+            <span class="service__num">01</span>
+            <h3>Հարսանիք</h3>
+            <p>Ծրագիր, երթուղի, հագուստի խորհուրդ, RSVP և հեշթեգ՝ ձեր զույգի ոճով։</p>
+            <a href="#contact" class="text-link">Պատվիրել</a>
+          </li>
+          <li class="service service--b reveal" style="--i:1">
+            <span class="service__num">02</span>
+            <h3>Ծննդյան օր</h3>
+            <p>Վայր, ժամ, լուսանկարներ և հյուրերի պատասխան՝ գեղեցիկ և հստակ։</p>
+            <a href="#contact" class="text-link">Պատվիրել</a>
+          </li>
+          <li class="service service--c reveal" style="--i:2">
+            <span class="service__num">03</span>
+            <h3>Ընտանեկան տոն</h3>
+            <p>Մկրտություն, հոբելյան, նշանադրություն՝ ջերմ մատուցումով։</p>
+            <a href="#contact" class="text-link">Պատվիրել</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Աշխատանքներ</p>
+          <h2 class="section__title">Բացիր և տես՝ ինչպես կլինի քո հրավերը</h2>
+          <p class="section__lede">Live օրինակներ · մեկ հպում, և դու արդեն ներսում ես։</p>
+        </header>
+        <div class="work__grid">
+          <a class="work-card work-card--live reveal" style="--i:0" href="https://tigran-taguhi.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Բացել Տիգրան և Թագուհի հարսանյաց հրավերը">
+            <div class="work-card__media" style="--img:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80')">
+              <span class="work-card__badge">Live</span>
+              <span class="work-card__play" aria-hidden="true">Բացել</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__type">Հարսանիք</p>
+              <h3>Տիգրան և Թագուհի</h3>
+              <p>Հոկտեմբեր 2026 · Սևան</p>
+              <span class="work-card__cta">Բացել live հրավերը</span>
+            </div>
+          </a>
+          <a class="work-card work-card--live reveal" style="--i:1" href="https://milena-birthday.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Բացել Միլենա 25 ծննդյան հրավերը">
+            <div class="work-card__media" style="--img:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80')">
+              <span class="work-card__badge">Live</span>
+              <span class="work-card__play" aria-hidden="true">Բացել</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__type">Ծննդյան օր</p>
+              <h3>Միլենա · 25</h3>
+              <p>Սեպտեմբեր 2026 · Երևան</p>
+              <span class="work-card__cta">Բացել live հրավերը</span>
+            </div>
+          </a>
+          <a class="work-card reveal" style="--i:2" href="#contact">
+            <div class="work-card__media" style="--img:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80')">
+              <span class="work-card__badge work-card__badge--soon">Քո հերթը</span>
+              <span class="work-card__play" aria-hidden="true">Սկսել</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__type">Ընտանեկան տոն</p>
+              <h3>Ձեր նախագիծը</h3>
+              <p>Կպատրաստենք ձեր օրվա համար</p>
+              <span class="work-card__cta">Պատվիրել նմանը</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Գործընթաց</p>
+          <h2 class="section__title">Երեք պարզ քայլ</h2>
+        </header>
+        <ol class="process__list">
+          <li class="process__item reveal" style="--i:0">
+            <span class="process__num">01</span>
+            <h3>Գրում եք մեզ</h3>
+            <p>Տոնի տեսակը, ամսաթիվը և կարճ նկարագրությունը։</p>
+          </li>
+          <li class="process__item reveal" style="--i:1">
+            <span class="process__num">02</span>
+            <h3>Հաստատում ենք ոճը</h3>
+            <p>Կառուցվածք, գույներ և բաժիններ՝ ձեր տոնին համապատասխան։</p>
+          </li>
+          <li class="process__item reveal" style="--i:2">
+            <span class="process__num">03</span>
+            <h3>Ստանում եք հղումը</h3>
+            <p>Ուղարկում եք հյուրերին և կիսում եք ուրախությունը։</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__shell reveal">
+          <div class="contact__intro">
+            <p class="section__eyebrow">Կապ</p>
+            <h2 class="section__title">Պատրաստենք ձեր հրավերը միասին</h2>
+            <p class="section__lede">
+              Ընտրեք հարմար եղանակը։ Սովորաբար պատասխանում ենք նույն օրը՝ ձևաչափով, ժամկետով և մոտավոր արժեքով։
+            </p>
+            <ul class="contact__tips">
+              <li>Տոնի տեսակը</li>
+              <li>Ամսաթիվը</li>
+              <li>Կարճ նկարագրություն</li>
+            </ul>
+            <div class="contact__primary">
+              <a class="btn btn--primary contact__main-cta" href="tel:+37496035598">
+                Զանգել հիմա
+              </a>
+              <a class="btn btn--ig" href="https://www.instagram.com/momenta1208" target="_blank" rel="noopener noreferrer">
+                Այցելել Instagram
+              </a>
+            </div>
+          </div>
+
+          <div class="contact__channels">
+            <a class="contact-card contact-card--tg" href="https://t.me/nazaryan21mann" target="_blank" rel="noopener noreferrer" aria-label="Գրել Momenta-ին Telegram-ով">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M21.5 4.6 2.9 11.7c-.9.35-.88 1.62.1 1.9l4.7 1.45 1.85 5.55c.24.74 1.18.96 1.72.4l2.55-2.7 4.85 3.55c.72.52 1.72.14 1.92-.74L22.9 5.7c.22-.96-.7-1.7-1.4-1.1Z" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-card__meta">
+                <span class="contact-card__label">Telegram</span>
+                <span class="contact-card__value contact-card__value--tg"><em>t.me/</em>Momenta</span>
+              </span>
+              <span class="contact-card__action">Բացել</span>
+            </a>
+
+            <a class="contact-card contact-card--fb" href="https://www.facebook.com/share/1CvJVSNNU9/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Բացել Momenta Facebook էջը">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M14.1 8.2H16V5.4h-1.9c-2.3 0-3.8 1.5-3.8 4v1.5H8.8v2.8h1.5V19h2.9v-5.3h2.2l.4-2.8h-2.6V9.6c0-.8.3-1.4 1.3-1.4Z" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-card__meta">
+                <span class="contact-card__label">Facebook</span>
+                <span class="contact-card__value contact-card__value--fb"><em>fb.com/</em>Momenta</span>
+              </span>
+              <span class="contact-card__action">Բացել</span>
+            </a>
+
+            <a class="contact-card contact-card--ig" href="https://www.instagram.com/momenta1208" target="_blank" rel="noopener noreferrer" aria-label="Բացել Momenta Instagram էջը">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="1.8"/><circle cx="17.1" cy="6.9" r="1.05" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-card__meta">
+                <span class="contact-card__label">Instagram</span>
+                <span class="contact-card__value contact-card__value--ig"><em>@</em>momenta1208</span>
+              </span>
+              <span class="contact-card__action">Բացել</span>
+            </a>
+
+            <a class="contact-card contact-card--call" href="tel:+37496035598" aria-label="Զանգել 096 03 55 98">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M8.2 4.8c.4-.4 1-.5 1.5-.3l2 1c.5.2.8.7.8 1.2v2.1c0 .4-.2.8-.5 1l-1.3.9a10.5 10.5 0 0 0 4.6 4.6l.9-1.3c.2-.3.6-.5 1-.5h2.1c.5 0 1 .3 1.2.8l1 2c.2.5.1 1.1-.3 1.5l-1.2 1.2c-.4.4-1 .6-1.6.5-3.5-.5-6.8-2.5-9.2-4.9S5.5 10.3 5 6.8c-.1-.6.1-1.2.5-1.6L8.2 4.8Z" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-card__meta">
+                <span class="contact-card__label">Հեռախոս</span>
+                <span class="contact-card__value contact-card__value--phone"><em>096</em> 03 55 98</span>
+              </span>
+              <span class="contact-card__action">Զանգել</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__brand">
+      <img class="footer__logo" src="img/logo-mark.png" alt="" width="56" height="56" />
+      Momenta
+    </p>
+    <p>Թվային հրավերներ · Երևան</p>
+    <a href="#top">Վերև</a>
+  </footer>
+
+  <nav class="mobile-dock" id="mobileDock" aria-label="Արագ գործողություններ">
+    <a href="tel:+37496035598" class="mobile-dock__btn mobile-dock__btn--ghost">Զանգել</a>
+    <a href="#contact" class="mobile-dock__btn mobile-dock__btn--primary">Պատվիրել</a>
+  </nav>
+
+  <script src="script.js?v=20260813k" defer></script>
+</body>
+</html>
