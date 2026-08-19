@@ -47,6 +47,12 @@ body {
     height: 42px;
   }
 
+  .site-header .brand__mark {
+    width: 55px;
+    height: 55px;
+    transform: translateY(15%);
+  }
+
   .brand__name {
     font-size: 1.12rem;
   }
@@ -225,6 +231,19 @@ body {
 
   .work-card__cta {
     width: 100%;
+  }
+
+  .date-invite__shell {
+    padding: 1.25rem 1.05rem;
+  }
+
+  .date-invite__preview {
+    min-height: 230px;
+  }
+
+  .date-invite__open {
+    width: 100%;
+    justify-content: center;
   }
 
   .about__panel {

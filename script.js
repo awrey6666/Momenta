@@ -113,7 +113,7 @@
     });
   });
 
-  const sectionIds = ["about", "services", "work", "process", "contact"];
+  const sectionIds = ["about", "services", "work", "date", "process", "contact"];
   const sections = sectionIds
     .map((id) => document.getElementById(id))
     .filter(Boolean);

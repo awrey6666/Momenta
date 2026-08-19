@@ -171,6 +171,12 @@ p {
   box-shadow: none;
 }
 
+.site-header .brand__mark {
+  width: 70px;
+  height: 70px;
+  transform: translateY(15%);
+}
+
 .brand__mark img {
   width: 100%;
   height: 100%;
@@ -1061,6 +1067,179 @@ a:hover .text-link::after,
   color: var(--ink-soft);
 }
 
+/* Romantic date invite */
+.date-invite__shell {
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.35rem, 3.5vw, 2.1rem);
+  border-radius: calc(var(--radius) + 4px);
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(251, 113, 133, 0.35), transparent 42%),
+    radial-gradient(ellipse at 90% 90%, rgba(159, 18, 57, 0.45), transparent 50%),
+    linear-gradient(145deg, #9f1239 0%, #be123c 48%, #881337 100%);
+  border: 1px solid rgba(255, 228, 230, 0.22);
+  box-shadow: 0 28px 64px rgba(136, 19, 55, 0.28);
+  color: #fff7f8;
+}
+
+.date-invite__copy .section__title {
+  max-width: 18ch;
+}
+
+.date-invite__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.15rem 0 1.4rem;
+}
+
+.date-invite__tags li {
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 241, 242, 0.16);
+  border: 1px solid rgba(255, 228, 230, 0.28);
+  color: #ffe4e6;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.date-invite__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.date-invite__ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff7f8;
+  border: 1px solid rgba(255, 228, 230, 0.35);
+}
+
+.date-invite__ghost:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.date-invite__preview {
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  background:
+    linear-gradient(180deg, rgba(136, 19, 55, 0.2), rgba(136, 19, 55, 0.78)),
+    url("https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80") center / cover;
+  border: 1px solid rgba(255, 228, 230, 0.35);
+  box-shadow: 0 16px 36px rgba(88, 12, 36, 0.28);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+.date-invite__preview:hover,
+.date-invite__preview:focus-visible {
+  transform: translateY(-5px);
+  border-color: rgba(255, 241, 242, 0.7);
+  box-shadow: 0 22px 44px rgba(88, 12, 36, 0.4);
+}
+
+.date-invite__chrome {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.7rem 0.85rem;
+  background: rgba(255, 255, 255, 0.94);
+  color: #4c0519;
+}
+
+.date-invite__dots {
+  display: flex;
+  gap: 0.28rem;
+  flex-shrink: 0;
+}
+
+.date-invite__dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fda4af;
+}
+
+.date-invite__dots i:nth-child(2) {
+  background: #fb7185;
+}
+
+.date-invite__dots i:nth-child(3) {
+  background: #e11d48;
+}
+
+.date-invite__url {
+  flex: 1;
+  min-width: 0;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #9f1239;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.date-invite__preview-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex: 1;
+  padding: 1.2rem 1.2rem 1.25rem;
+}
+
+.date-invite__preview-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fecdd3;
+  margin-bottom: 0.4rem;
+}
+
+.date-invite__preview strong {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.date-invite__preview-hint {
+  margin-top: 0.25rem;
+  color: rgba(255, 241, 242, 0.88);
+  font-size: 0.92rem;
+}
+
+.date-invite__open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin-top: 1rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #9f1239;
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s var(--ease), background 0.25s var(--ease);
+}
+
+.date-invite__preview:hover .date-invite__open,
+.date-invite__preview:focus-visible .date-invite__open {
+  transform: translateX(3px);
+  background: #fff1f2;
+}
+
 /* Contact */
 .contact {
   padding-bottom: 2rem;
@@ -1439,6 +1618,12 @@ a[href^="tel"] {
     align-items: center;
     gap: 2.5rem;
     padding: 1.85rem;
+  }
+
+  .date-invite__shell {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 2rem;
   }
 
   .contact__channels {
